@@ -1,5 +1,5 @@
 
-import logo from "../src/images/my logo.png"; // import the image
+import logo from "./images/my-logo.png"; // import the image
 
 function Header() {
   return (
